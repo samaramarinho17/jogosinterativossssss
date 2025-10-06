@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galaxy Cat Dash</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bgCanvas"></canvas>
+
+<div class="game-container">
+    <h1>Galaxy Cat Dash 🐱🌈</h1>
+    <p class="tutorial">Use ↑ para subir, ↓ para descer! Colete cookies e estrelas, evite obstáculos!</p>
+    <canvas id="gameCanvas" width="800" height="400"></canvas>
+    <p id="score">Pontuação: 0</p>
+    <button onclick="location.reload()">Reiniciar</button>
+</div>
+
+<script src="../bg.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
